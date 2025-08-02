@@ -1,0 +1,24 @@
+/*definindo a lateral fixa para o menu*/
+.menu-vertical{
+    width: 200px;
+    height: 100vh;
+    position: fixed;
+    background-color: rgb(184, 20, 20);
+    padding-top: 40px; /*espaço entre o topo da tela*/
+}
+/*remove os marcadores e atribuindo espaçamento padrao da lista*/
+.menu-vertical li{
+     list-style: none;
+     padding: 0;
+}
+/*estilizando os links do menu*/
+.menu-vertical a{
+    display: block;
+    color: rgb(255, 255, 255);
+    padding: 15px;
+    text-decoration: none;
+}
+.menu-vertical a:hover {
+background-color: rgb(255, 255, 255);
+color: brown;
+}

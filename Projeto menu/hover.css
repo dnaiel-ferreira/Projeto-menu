@@ -1,0 +1,30 @@
+.menu-hover, ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    background-color: white;
+    padding: 10px 20 px;
+    justify-content: center;
+}
+
+.menu-hover a{
+    text-decoration: none;
+    color: black;
+    position: relative;
+    padding: 5px; /*transição suave na mudança de cor*/
+    transition: color 0.5s ease;
+}
+.menu-hover a::after{
+    content: ""; /*cria um elememto vazio ( conteudo vazio)*/
+    position: absolute; /*posição da linha em relação ao texto*/
+    bottom: 0;
+    left: 0;/*a linha ira comecar a aparecer do lado esqurdo*/
+    width: 0;/*linha começa 'invisivel com 0% de largura*/
+    background-color: brown;
+    transition: width 0.5s ease;
+    height: 2px;
+
+}
+.menu-hover a:hover::after{
+    width: 100%;
+}

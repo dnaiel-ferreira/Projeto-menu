@@ -1,0 +1,64 @@
+/*definindo a lateral fixa para o menu*/
+.menu-vertical{
+    display: none;
+    width: 200px;
+    height: 100vh;
+    position: fixed;
+    background-color: rgb(119, 28, 28);
+    padding-top: 40px; /*espaço entre o topo da tela*/
+}
+/*remove os marcadores e atribuindo espaçamento padrao da lista*/
+.menu-vertical li{
+     list-style: none;
+     padding: 0; 
+     height: 60px;
+
+}
+/*estilizando os links do menu*/
+.menu-vertical a{
+    display: block;
+    color: aliceblue;
+    padding: 15px;
+    text-decoration: none;
+}
+.menu-vertical a:hover {
+background-color: rgb(212, 20, 20);
+color: brown;
+}
+#menu{
+    display: none; /*Esconde o ícone checkbox da tela*/
+}
+
+.menu-vertical li{
+    list-style-type: none;
+}
+/*ESTILIZANDO A LABEL*/
+.menuicone{
+    display: block;/*Exibe cada item, como um bloco, ocupando sua propria linha*/
+    background-color:black;
+    color: white;/*Cor letra*/
+    padding: 10px;
+    cursor: pointer;
+    width: fit-content;/*Ajusta a largura ao tamanho do conteúdo*/
+}
+/*ESTILO DO MENU OCULTO*/
+.menu-vertical{
+    display: none;
+    flex-direction: column;
+    background-color: rgb(0, 0, 0);
+   
+}
+li{
+    height: 20px;
+}
+/*ESTILIZAÇÃO DOS LINKS DENTRO DO MENU OCULTO*/
+.menu-vertical a{
+    color: white;
+    padding: 20px;
+    text-decoration: none;    
+}
+/*Regra exibe o menu quando o checkbox é marcado (selecionado)*/
+#menu:checked + .menuicone + .menu-vertical{
+    display: flex; 
+    flex-direction: column;
+}

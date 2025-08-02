@@ -1,0 +1,36 @@
+#menu{
+    display: none; /*Esconde o ícone checkbox da tela*/
+}
+
+.menu-mobile li{
+    list-style-type: none;
+}
+/*ESTILIZANDO A LABEL*/
+.menuicone{
+    display: block;/*Exibe cada item, como um bloco, ocupando sua propria linha*/
+    background-color:black;
+    color: white;/*Cor letra*/
+    padding: 10px;
+    cursor: pointer;
+    width: fit-content;/*Ajusta a largura ao tamanho do conteúdo*/
+}
+/*ESTILO DO MENU OCULTO*/
+.menu-mobile{
+    display: none;
+    flex-direction: column;
+    background-color: rgb(0, 0, 0);
+   
+}
+li{
+    height: 20px;
+}
+/*ESTILIZAÇÃO DOS LINKS DENTRO DO MENU OCULTO*/
+.menu-mobile a{
+    color: white;
+    padding: 20px;
+    text-decoration: none;    
+}
+/*Regra exibe o menu quando o checkbox é marcado (selecionado)*/
+#menu:checked + .menuicone + .menu-mobile{
+    display: flex;
+}
